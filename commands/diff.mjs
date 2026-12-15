@@ -332,5 +332,7 @@ export async function run(args) {
   label('via diff add <tool> "<resp>"', 'store a tool response');
   label('via diff show',                'show last comparison');
   label('via diff list',                'list all saved diffs');
+  label('via diff --live "prompt"',    'stream two AI tools side by side');
+  label('  --tools claude,openai',       'specify which tools to compare (default: claude,openai)');
   headingEnd();
 }

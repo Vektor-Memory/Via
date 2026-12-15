@@ -4,6 +4,15 @@ All notable changes to Via are documented here.
 
 ---
 
+## [0.4.3] - 2026-12-15
+
+### Fixed
+- Box-drawing characters, arrows and dashes in `via prompt` and `via convert` output were garbled in the published 0.4.2 package (a text-encoding error). Both files are clean again.
+- `via diff --live` and `--tools` now appear in the `via diff` help.
+- The package ships without private working folders (`.via`, `.via-research`, board files).
+
+---
+
 ## [0.4.2] - 2026-06-15
 
 ### Added: Interactive TUI — full arrow-key command palette

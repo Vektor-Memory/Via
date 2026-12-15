@@ -194,8 +194,8 @@ function showFormats() {
 // ── Main ──────────────────────────────────────────────────────────────────────
 
 // ── Batch folder conversion ───────────────────────────────────────────────────
-import { readdirSync, statSync, existsSync as _existsSync, mkdirSync } from 'fs';
-import { join as _join, extname as _extname, basename as _basename, dirname } from 'path';
+import { readdirSync, existsSync as _existsSync, mkdirSync } from 'fs';
+import { join as _join, extname as _extname, basename as _basename } from 'path';
 import { execSync as _execSync } from 'child_process';
 
 function collectConvertFiles(dir, ext) {

@@ -1,0 +1,13 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+.via/
+*.vstate.json
+*.vaudit.jsonl
+.DS_Store
+tests/
+.cursor/
+
+test_via_prompt.py
+via-cleanup.py

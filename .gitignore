@@ -1,0 +1,8 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+.via/
+*.vstate.json
+*.vaudit.jsonl
+.DS_Store
