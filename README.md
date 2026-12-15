@@ -1,9 +1,7 @@
 # Via — by Vektor Memory - v0.4.3
 
 > Route anything. Remember everything. Works everywhere.
->
-<img width="926" height="458" alt="image" src="https://github.com/user-attachments/assets/297b1e7f-0940-42c3-9808-81bd01698414" />
-
+<img width="1105" height="561" alt="Screenshot 2026-12-15 133703" src="https://github.com/user-attachments/assets/175fb6c1-6e62-455a-8f02-3d594342056e" />
 
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
